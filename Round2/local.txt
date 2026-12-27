@@ -1,0 +1,3 @@
+grid centers [(-14271552, 0), (0, -10368889), (14271552, 0), (8820304, 16777216), (-8820304, 16777216)]
+max sum ceiling 8 error upper bound 5.545116820761853e-11
+PASS: 32 matrices, 448 signed coordinate bounds

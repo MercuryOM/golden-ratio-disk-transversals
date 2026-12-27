@@ -1,0 +1,19 @@
+five: 1 nodes=59745 local=141
+control (sixth not required) excluded=0
+d=25 roots=182 calls=715 forced=218 five=205 extra=7325 open=0
+d=26 roots=371 calls=39344 forced=1816 five=1746 extra=70836 open=0
+d=27 roots=567 calls=71725 forced=3979 five=5543 extra=267149 open=0
+d=28 roots=770 calls=91914 forced=5843 five=9645 extra=467519 open=0
+d=29 roots=980 calls=105027 forced=7172 five=12861 extra=639604 open=0
+d=30 roots=1197 calls=112799 forced=8059 five=15057 extra=763533 open=0
+d=31 roots=1421 calls=117750 forced=8701 five=16498 extra=859835 open=0
+d=32 roots=1652 calls=121875 forced=9171 five=17544 extra=937044 open=0
+d=33 roots=1890 calls=124580 forced=9423 five=17724 extra=951180 open=0
+d=34 roots=2135 calls=127052 forced=9612 five=17781 extra=956608 open=0
+d=35 roots=2387 calls=129481 forced=9792 five=17832 extra=960823 open=0
+d=36 roots=2646 calls=131894 forced=9955 five=17855 extra=962103 open=0
+d=37 roots=2912 calls=134295 forced=10112 five=17868 extra=963435 open=0
+d=38 roots=3185 calls=136725 forced=10262 five=17875 extra=964344 open=0
+d=39 roots=3465 calls=139147 forced=10405 five=17875 extra=964344 open=0
+d=40 roots=3752 calls=141601 forced=10549 five=17875 extra=964344 open=0
+d=41 roots=4046 calls=144131 forced=10694 five=17875 extra=964344 open=0

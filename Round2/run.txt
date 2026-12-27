@@ -1,0 +1,19 @@
+at most five: PASS nodes=57825 local=137 depth=100
+d_bin=25 roots=182 boxes=182 filters=279 guards=0 branches=0 failed=0
+d_bin=26 roots=371 boxes=371 filters=2429 guards=2 branches=1766 failed=0
+d_bin=27 roots=567 boxes=751 filters=6263 guards=1663 branches=4322 failed=0
+d_bin=28 roots=770 boxes=970 filters=8604 guards=1762 branches=6119 failed=0
+d_bin=29 roots=980 boxes=1180 filters=10483 guards=1762 branches=7527 failed=0
+d_bin=30 roots=1197 boxes=1397 filters=11912 guards=1762 branches=8508 failed=0
+d_bin=31 roots=1421 boxes=1621 filters=12888 guards=1762 branches=9068 failed=0
+d_bin=32 roots=1652 boxes=1852 filters=13406 guards=1762 branches=9193 failed=0
+d_bin=33 roots=1890 boxes=2090 filters=13738 guards=1762 branches=9193 failed=0
+d_bin=34 roots=2135 boxes=2335 filters=14037 guards=1762 branches=9193 failed=0
+d_bin=35 roots=2387 boxes=2587 filters=14316 guards=1762 branches=9193 failed=0
+d_bin=36 roots=2646 boxes=2846 filters=14595 guards=1762 branches=9193 failed=0
+d_bin=37 roots=2912 boxes=3112 filters=14863 guards=1762 branches=9193 failed=0
+d_bin=38 roots=3185 boxes=3385 filters=15132 guards=1762 branches=9193 failed=0
+d_bin=39 roots=3465 boxes=3665 filters=15403 guards=1762 branches=9193 failed=0
+d_bin=40 roots=3752 boxes=3952 filters=15680 guards=1762 branches=9193 failed=0
+d_bin=41 roots=4046 boxes=4246 filters=15958 guards=1762 branches=9193 failed=0
+six or more: PASS

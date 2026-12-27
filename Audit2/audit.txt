@@ -1,0 +1,7 @@
+Round2 manifest OK
+diameter and auxiliary Round1 margins OK
+S 16777216 offset < 0.724599 grid units
+S 1048576 offset < 0.392213 grid units
+two boundary midpoints + opposite vertex: squared min height > 1.24
+448 direct gradients: max weight sum 197968070780699/25000000000000 residual < 8279/100000000000000000
+PASS
