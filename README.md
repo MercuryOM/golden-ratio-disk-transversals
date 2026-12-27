@@ -1,4 +1,32 @@
-# The golden ratio for line transversals to disjoint congruent disks
+# Sharp golden-ratio bound for disjoint congruent disks
+
+**MercuryOM · v1.1 · Lean 4 proof**
+
+For a finite pairwise disjoint family of congruent closed disks of positive radius, if every triple admits a line transversal, dilation about the centres by **(1 + √5)/2** suffices. A five-disk example shows sharpness. See Result.lean. The unrestricted overlapping case remains outside this theorem.
+
+For diameter one the equivalent width of a strip meeting the original disks is (√5 − 1)/2, as in the question attributed to Eckhoff in [Heppes, p. 464](https://link.springer.com/content/pdf/10.1007/s00454-005-1181-3.pdf#page=2). A strip of width w meeting the disks corresponds to a centre strip of width w + 1. The auxiliary infinite-family bound is used only to exclude equality. Hadwiger already gives a stronger result for infinite disjoint families.
+
+## Formal verification
+
+[Proof directory](Lean-v1.1/) · 99 Lean files. The Lean sources match the audited snapshot byte for byte. The Windows build helper defaults to a local package directory. For replay use Windows, elan with the pinned toolchain, Python 3 with assertions enabled, and PowerShell from this directory:
+
+    cd Lean-v1.1
+    lake update
+    lake exe cache get
+    $env:GOLD_PACKAGES = (Resolve-Path .lake/packages).Path
+    python -X utf8 -B reproduce.py
+
+The project audit rebuilt local modules against cached mathlib, examined theorem statements and axiom dependencies, and replayed exports with leanchecker, con-leche and con-ron. Only the standard axioms propext, Classical.choice and Quot.sound were allowed. The bundled driver does not necessarily run every independent check. The audit does not establish novelty or constitute peer review.
+
+AI systems assisted research, proof writing, implementation and checking. Original work © MercuryOM. All rights reserved. Third-party dependencies retain their own terms.
+
+---
+
+## Historical notes for the previous release
+
+The status, scripts and checksums described below refer to the earlier version only.
+
+The golden ratio for line transversals to disjoint congruent disks
 
 **MercuryOM · Computer-assisted research draft v1.0 · 27 December 2026**
 
@@ -59,4 +87,3 @@ The Python cross-check verifies the supplied file hashes before recomputing boun
 ## Status
 
 The argument received a separate internal AI-assisted review. It has not undergone external peer review. This release contains no Lean proof and claims no priority determination. AI systems contributed substantially to the mathematical arguments, implementation, checking and writing. All rights reserved for original contributions.
-
